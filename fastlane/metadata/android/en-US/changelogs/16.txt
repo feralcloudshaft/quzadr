@@ -1,0 +1,4 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+Improved price-card layout across screen sizes.
+- The blue favorite badge keeps fixed dimensions while its title adapts slightly to screen width.
+- The 100$ label is centered with the flag, and update time/date remain visible without increasing row height.
